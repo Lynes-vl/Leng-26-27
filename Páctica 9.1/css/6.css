@@ -1,0 +1,57 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.main-image {
+    background: url('img/bosque.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+
+.main-image h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.strike {
+    text-decoration: line-through;
+}
+
+.main-image p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.btn {
+    background-color: transparent;
+    color: white;
+    border: 1.5px solid white;
+    padding: 12px 28px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: white;
+    color: black;
+}
